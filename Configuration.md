@@ -13,9 +13,231 @@ Below the settings form there's a link "Advanced settings". Following this link 
 
 <dt>access_for_users_only</dt>
 <dd>Whether only registered users have access to the forum (1) or not (0).</dd>
-
 <dt>access_permission_checks</dt>
 <dd>Whether to perform IP and user agent checks (1) or not (0); do not edit, is set automatically if you specify banned IPs or user agents (since version 2.1).</dd>
-
+<dt>ajax_preview</dt>
+<dd>AJAX Preview (AJAX Preview) enabled (1) or disabled (0) (since version 2.2).</dd>
+<dt>akismet_check_registered</dt>
+<dd>whether posts by registered users should be checked with Akismet (1=on/0=off, only if akismet_key is set).</dd>
+<dt>akismet_entry_check</dt>
+<dd>Check forum entries for spam with akismet (1=on/0=off, only if akismet_key is set).</dd>
+<dt>akismet_key</dt>
+<dd>Key for the akismet service (Wordpress API Key).</dd>
+<dt>akismet_mail_check</dt>
+<dd>Check email messages for spam with akismet (1=on/0=off, only if akismet_key is set).</dd>
+<dt>auto_delete_spam</dt>
+<dd>Number of hours after spam should be deleted automatically (only if akismet_key is set, 0=disabled).</dd>
+<dt>auto_lock</dt>
+<dd>Number of replies after a thread will be locked automatically (0=disabled).</dd>
+<dt>auto_lock_old_threads</dt>
+<dd>Number of days after a thread will be locked automatically (0=disabled).</dd>
+<dt>autolink</dt>
+<dd>Whether URLs sould be replaced by links (1) or not (0).</dd>
+<dt>autologin</dt>
+<dd>Should automatic log in by cookie be available? (1=enabled/0=disabled)</dd>
+<dt>avatar_max_filesize</dt>
+<dd>Maximum filesize of avatar images in KB.</dd>
+<dt>avatar_max_height</dt>
+<dd>Maximum avatar height in px.</dd>
+<dt>avatar_max_width</dt>
+<dd>Maximum avatar width in px.</dd>
+<dt>avatars</dt>
+<dd>Avatars enabled for postings and profiles (2), only for profiles (1) or disabled (0).</dd>
+<dt>bad_behavior</dt>
+<dd>Bad-Behavior spam protection (1=enabled/0=disabled).</dd>
+<dt>bbcode</dt>
+<dd>BB Codes (1=enabled/0=disabled)</dd>
+<dt>bbcode_code</dt>
+<dd>BB Code for code (1=enabled/0=disabled).</dd>
+<dt>bbcode_color</dt>
+<dd>BB Code for text color (1=enabled/0=disabled)</dd>
+<dt>bbcode_flash</dt>
+<dd>BB Code to insert flash videos (1=enabled/0=disabled; since version 2.1)</dd>
+<dt>bbcode_img</dt>
+<dd>BB Code for images (1=enabled/0=disabled)</dd>
+<dt>bbcode_size</dt>
+<dd>BB Code for text size (1=enabled/0=disabled)</dd>
+<dt>bbcode_tex</dt>
+<dd>BB Code for TeX formulas. To enable it, specify the URL of a TeX image service (e.g. http://chart.apis.google.com/chart?cht=tx&chl=) (since version 2.2).</dd>
+<dt>captcha_email</dt>
+<dd>CAPTCHA in contact form graphical (2), mathematical (1) or disabled (0).</dd>
+<dt>captcha_posting</dt>
+<dd>CAPTCHA in posting form graphical (2), mathematical (1) or disabled (0).</dd>
+<dt>captcha_register</dt>
+<dd>CAPTCHA in register form graphical (2), mathematical (1) or disabled (0).</dd>
+<dt>cookie_validity_days</dt>
+<dd>Number of days cookies are valid (since version 2.1).</dd>
+<dt>count_users_online</dt>
+<dd>Users online count period in minutes (0=disabled).</dd>
+<dt>count_views</dt>
+<dd>Views counter (1=enabled/0=disabled)</dd>
+<dt>daily_actions_time</dt>
+<dd>Time to perform the "daily actions" (clearing up data etc.); e.g. "3:30" means that the first request after 3:30 AM (server time) will trigger it (since version 2.1).</dd>
+<dt>deep_reply</dt>
+<dd>From which level (number) a reply is handeled as "deep reply" (affects the indentation).</dd>
+<dt>default_email_contact</dt>
+<dd>Whether e-mail addresses of users are contactable (1) or not (0) by default.</dd>
+<dt>delete_ips</dt>
+<dd>Number of hours after IP addresses should be deleted. Note that deleting IPs is done once per day ony so IPs might be saved up to 24 hours even though a smaller value was specified (0 = no deletion).</dd>
+<dt>default_view</dt>
+<dd>default tree structure view (0) or table view (1).</dd>
+<dt>dont_reg_edit_by_admin</dt>
+<dd>Unnoticed edit of entries by admins (1=enabled/0=disabled).</dd>
+<dt>dont_reg_edit_by_mod</dt>
+<dd>Unnoticed edit of entries by moderators (1=enabled/0=disabled).</dd>
+<dt>edit_delay</dt>
+<dd>Number of minutes after a posting will be marked as edited when editing (only if show_if_edited is set to 1).</dd>
+<dt>edit_max_time_period</dt>
+<dd>Maximum time period a posting can be edited.</dd>
+<dt>edit_min_time_period</dt>
+<dd>minimum time period a posting can be edited even if got replies and user_edit_if_no_replies set to 1</dd>
+<dt>email_maxlength</dt>
+<dd>Maximum length of email addresses</dd>
+<dt>email_notification_unregistered</dt>
+<dd>Whether unregistered users can receive e-mail notifications (1) or not (2).</dd>
+<dt>empty_postings_possible</dt>
+<dd>Whether postings without text are possible (1) or not (2).</dd>
+<dt>entries_by_users_only</dt>
+<dd>Whether only registered users can post messages (1) or unregistered users, too (0).</dd>
+<dt>flash_default_height</dt>
+<dd>default height of flash videos (only if bbcode_flash is enabled; since version 2.1)</dd>
+<dt>flash_default_width</dt>
+<dd>default width of flash videos (only if bbcode_flash is enabled; since version 2.1)</dd>
+<dt>flood_prevention_minutes</dt>
+<dd>how many minutes an IP address is blocked from posting again (0=disabled)</dd>
+<dt>fold_threads</dt>
+<dd>whether the threads are folded (1) or not (0) by default</dd>
+<dt>forum_address</dt>
+<dd>URL of the forum</dd>
+<dt>forum_description</dt>
+<dd>a short description of the forum</dd>
+<dt>forum_disabled_message</dt>
+<dd>message displayed if the forum is disabled</dd>
+<dt>forum_email</dt>
+<dd>forum e-mail address</dd>
+<dt>forum_enabled</dt>
+<dd>whether the forum is enabled (1) or not (0)</dd>
+<dt>forum_readonly</dt>
+<dd>readonly mode enabled (1) or disabled (0)</dd>
+<dt>home_linkaddress</dt>
+<dd>URL of the home link</dd>
+<dt>home_linkname</dt>
+<dd>name of the home link (empty=disabled)</dd>
+<dt>hp_maxlength</dt>
+<dd>maximum number of characters of a homepage address</dd>
+<dt>language_file</dt>
+<dd>name of the language file</dd>
+<dt>last_changes</dt>
+<dd>Timestamp of the last setting changes, do not edit (since version 2.2).</dd>
+<dt>last_reply_link</dt>
+<dd>no function in current version</dd>
+<dt>latest_postings</dt>
+<dd>how many latest postings should be displayed in a list on the index page (0=disabled)</dd>
+<dt>location_maxlength</dt>
+<dd>maximum number of characters in location name</dd>
+<dt>location_word_maxlength</dt>
+<dd>maximum length of a word in the location name</dd>
+<dt>mail_parameter</dt>
+<dd>sets additional_parameters for the php mail() function</dd>
+<dt>max_read_items</dt>
+<dd>Maximum number of read postings saved in user settings and cookie (since version 2.2).</dd>
+<dt>min_pw_length</dt>
+<dd>minimum number of characters in passwords</dd>
+<dt>name_maxlength</dt>
+<dd>maximum number of characters in user names</dd>
+<dt>name_word_maxlength</dt>
+<dd>maximum length of words</dd>
+<dt>next_daily_actions</dt>
+<dd>time when the next "daily actions" will be performed (see daily_actions_time); is set automatically, do not edit (since version 2.1)</dd>
+<dt>page_browse_range</dt>
+<dd>range of the page browse navigation</dd>
+<dt>page_browse_show_last</dt>
+<dd>whether the last page should be displayed (1) or not (0) in the page browse navigation</dd>
+<dt>profile_maxlength</dt>
+<dd>maximum number of characters in profiels</dd>
+<dt>quote_symbol</dt>
+<dd>character used as quote symbol</dd>
+<dt>register_mode</dt>
+<dd>whether users can register themselves (0), themselves with admin/mod activation or registration only ba admins</dd>
+<dt>remember_last_visit</dt>
+<dd>set cookie with time of last visit to mark new postings (1=enabled/0=disabled)</dd>
+<dt>remember_userdata</dt>
+<dd>function to remember the user data by cookie (1=enabled/0=disabled)</dd>
+<dt>rss_feed</dt>
+<dd>RSS Feeds enabled (1) or disabled (0)</dd>
+<dt>rss_feed_max_items</dt>
+<dd>maximum number of items in RSS Feeds</dd>
+<dt>save_spam</dt>
+<dd>whether to save spam (marked as spam) (1) or not (0) if Akismet is enabled</dd>
+<dt>search_results_per_page</dt>
+<dd>number of search results per page</dd>
+<dt>session_prefix</dt>
+<dd>must be changed if there are several forum installations on the same domain</dd>
+<dt>show_if_edited</dt>
+<dd>Show if a posting was edited (1) or not (0).</dd>
+<dt>signature_maxlength</dt>
+<dd>maximum number of characters allowed in the sugnature</dd>
+<dt>smilies</dt>
+<dd>Smilies (1=enabled/0=disabled)</dd>
+<dt>stop_forum_spam</dt>
+<dd>Whether the spam protection service Stop Forum Spam should be used (1) or not (2)</dd>
+<dt>subject_maxlength</dt>
+<dd>maximum number of characters allowed in the subject</dd>
+<dt>subject_word_maxlength</dt>
+<dd>maximum number of characters of words in the subject</dd>
+<dt>syntax_highlighter</dt>
+<dd>syntax highlighter (1=enabled/0=disabled) (more info)</dd>
+<dt>tags</dt>
+<dd>tags (1=enabled/0=disabled)</dd>
+<dt>tag_cloud</dt>
+<dd>tag cloud (1=enabled/0=disabled)</dd>
+<dt>tag_cloud_day_period</dt>
+<dd>number of days relevant for the tag cloud</dd>
+<dt>tag_cloud_scale_max</dt>
+<dd>maximum word weight fpr the tag cloud</dd>
+<dt>tag_cloud_scale_min</dt>
+<dd>minimum word weight fpr the tag cloud</dd>
+<dt>temp_block_ip_after_repeated_failed_logins</dt>
+<dd>temporarily block an ip after repeated failed logins (1=enabled/0=disabled)</dd>
+<dt>template</dt>
+<dd>name of the template directory (until version 2.1).</dd>
+<dt>terms_of_use_agreement</dt>
+<dd>whether unregistered users have to agree to terms of use in order to post messages or register</dd>
+<dt>terms_of_use_url</dt>
+<dd>URL to the terms of use</dd>
+<dt>text_maxlength</dt>
+<dd>maximum number of characters in messages</dd>
+<dt>text_word_maxlength</dt>
+<dd>maximum number of characters of words in messages</dd>
+<dt>theme</dt>
+<dd>name of the theme directory (since version 2.2).</dd>
+<dt>threads_per_page</dt>
+<dd>number of threads displayed per page</dd>
+<dt>time_zone</dt>
+<dd>time zone identifier to set the time zone used by all date/time functions; the list of valid identifiers is available in the List of Supported Timezones; optional, requires PHP > 5.2.0; since version 2.1</dd>
+<dt>time_difference</dt>
+<dd>difference between server and forum time in minutes</dd>
+<dt>upload_images</dt>
+<dd>image upload (0=disabled/1=enabled for mods and admins/2=enabled for registered users/3=enabled for all)</dd>
+<dt>upload_max_img_height</dt>
+<dd>maximum height of uploaded images in pixels</dd>
+<dt>upload_max_img_size</dt>
+<dd>maximum file size of uploaded images in kb</dd>
+<dt>upload_max_img_width</dt>
+<dd>maximum width of uploaded images in pixels</dd>
+<dt>user_area_public</dt>
+<dd>accessibility of the user area for all users (1) or for registered users only (0)</dd>
+<dt>user_edit</dt>
+<dd>editing own postings disabled (0), enabled for registered users (1), enabled for all users (2)</dd>
+<dt>user_edit_if_no_replies</dt>
+<dd>Whether own postings can be edited only if there are no replies yet (1) or can be edited with replies (0).</dd>
+<dt>username_maxlength</dt>
+<dd>maximum number of characters in user names</dd>
+<dt>users_per_page</dt>
+<dd>number of users displayed per page</dd>
+<dt>version</dt>
+<dd>version of the forum installation</dd>
+<dt>very_deep_reply</dt>
+<dd>from which level (number) a reply is handeled as "very deep reply" (affects the indentation)</dd>
 
 </dl>
