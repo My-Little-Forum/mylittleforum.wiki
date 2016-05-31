@@ -2,9 +2,9 @@
 
 my little forum is a simple PHP and MySQL based internet forum that displays the messages in classical threaded view (tree structure). It is Open Source licensed under the GNU General Public License. The main claim of this web forum is simplicity. Furthermore it should be easy to install and run on a standard server configuration with PHP and MySQL.
 
-## Project discussion forum
+## Demo and project discussion forum
 
-* [Forum](http://mylittleforum.net/forum/)
+* http://mylittleforum.net/forum/
 
 ## Features
 
@@ -30,11 +30,11 @@ These features are advantageous for more serious or technical discussions where 
 
 ## Developers and supporters
 
-Mark alias Alex: project initiator, php coding
-Micha: JavaScript coding
-Auge: patcher, further development of version 1
-Alfie: patcher, forum moderator
-Robert: patcher, forum moderator
+* [Mark](http://mark.hoschek.com/) (alias Alex): project initiator, php coding
+* [Micha](http://derletztekick.com/): JavaScript and php coding
+* [Auge](http://www.auge8472.de/): patcher, [further development of version 1](http://www.auge8472.de/forum/forum.php)
+* [Alfie](http://bebac.at/): patcher, forum moderator
+* [Robert](http://www.bttr-software.de/): patcher, forum moderator
 
 ## Other resources used in my little forum
 
