@@ -40,11 +40,11 @@ These features are advantageous for more serious or technical discussions where 
 
 Thanks to the authors and development communities of the following resources used in my little forum:
 
-* Template engine: Smarty
-* Smarty plugin to display the threads (recursion): compiler.defun-plugin
-* BBCode Parser Class: BBCode Parser Class
-* Syntax highlighter: GeSHi Generic Syntax Highlighter
-* Bad-Behavior spam protection: Bad-Behavior
-* Akismet spam protection PHP class: PHP Akismet Class
-* Icons: Silk Icons
+* Template engine: [Smarty](http://www.smarty.net/)
+* Smarty plugin to display the threads (recursion): [compiler.defun-plugin](http://lammfellpuschen.de/compiler.defun/)
+* BBCode Parser Class: [BBCode Parser Class](http://www.christian-seiler.de/projekte/php/bbcode/index_en.html)
+* Syntax highlighter: [GeSHi Generic Syntax Highlighter](http://qbnz.com/highlighter/)
+* Bad-Behavior spam protection: [Bad-Behavior](http://www.bad-behavior.ioerror.us/)
+* Akismet spam protection PHP class: [PHP Akismet Class](http://miphp.net/blog/view/new_akismet_class)
+* Icons: [Silk Icons](http://www.famfamfam.com/lab/icons/silk/)
 
