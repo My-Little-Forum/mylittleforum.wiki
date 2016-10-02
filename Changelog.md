@@ -1,15 +1,38 @@
+## 2.3.6.1 (2016-08-04)
+
+- fix: forgot to actualise some scripts and files (install.php, update.php and the changelog) when releasing 2.3.6
+
+## 2.3.6 (2016-08-04)
+
+- feature: add a link to the list of all entries of the logged in user: [thread in the development forum](http://mylittleforum.net/forum/index.php?id=8782)
+- fix: wrong database connection data leads to a white page in case of a bug where an error message should be shown: [aa246404de](https://github.com/ilosuna/mylittleforum/commit/aa246404de76340e5c2f8d316619bba3bb88c7c6)
+- fix: wrong and imprecise translations in german.lang: i.e. [1f8cd40a46](https://github.com/ilosuna/mylittleforum/commit/1f8cd40a4621aa1d28aa66a4aa6ce9aec7d1ff7e) and [8f3b2ffcc4](https://github.com/ilosuna/mylittleforum/commit/8f3b2ffcc4038b1536291bed10d15bf3e859039b)
+- fix: wrong field format for `mlf2_userdata.last_login`: [dc60c18780](https://github.com/ilosuna/mylittleforum/commit/dc60c187802d42452facee8cb60b92ca4ffcb4d4)
+- fix: masking of an forgotten ampersand: [c6622a6636](https://github.com/ilosuna/mylittleforum/commit/c6622a66362236e88b63da839600af4ec34d13ef)
+
+## 2.3.5 (2016-06-02)
+
+- feature: showing registered users: http://mylittleforum.net/forum/index.php?id=8285
+- feature: mark locked thread without opening: http://mylittleforum.net/forum/index.php?id=8721
+- fix: set empty timestamp values to null for MySQL>=5.6.5
+- fix: JavaScript fix for iOS: http://mylittleforum.net/forum/index.php?id=8393
+- fix: sticky becomes unstuck when thread is edited-Fix: http://mylittleforum.net/forum/index.php?id=8310
+- fix: everal minor translation errors in german.lang: http://mylittleforum.net/forum/index.php?id=8549
+- update: replace mysql_* by mysqli_* functions: http://mylittleforum.net/forum/index.php?id=8942
+- update: Smarty (3.1.29)
+- update: Bad Behavior (2.2.18)
+
 ## 2.3.4 (2015-02-08)
 
 - Security vulnerability fix: http://mylittleforum.net/forum/index.php?id=8182
 - Smarty update (3.1.21)
-</ul>
 
 ## 2.3.3 (2014-04-10)
 
 - bugfix in posting.inc.php: http://mylittleforum.net/forum/index.php?id=7576
 - JavaScript bugfix: http://mylittleforum.net/forum/index.php?id=7612
 - language file bugfixes http://mylittleforum.net/forum/index.php?id=7621, http://mylittleforum.net/forum/index.php?id=7175
-- Smarty updated (3.1.17)</li>
+- Smarty updated (3.1.17)
 
 ## 2.3.2 (2013-11-24)
 
