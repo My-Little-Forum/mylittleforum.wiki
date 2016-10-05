@@ -10,4 +10,6 @@ The settings of an user offers the setting of forums language limited to *this* 
 
 For a custom localization edit one of the language files in the directory lang, save it as NAME_OF_THE_LANGUAGE.lang and select it the way described above.
 
+## Links
+
 * [Forum thread: Localization / translations](http://mylittleforum.net/forum/index.php?id=4157)
