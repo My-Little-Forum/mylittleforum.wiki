@@ -1,13 +1,13 @@
 ## Forum settings
 
-* Log in as admin (with the access data you specified at the installation; the login link is on the top right of the forum main page).
-* After logging in a link "Admin" should appear. Click on this link to access the admin area.
-* Click on "Forum settings". A form with the most important configuration settings appears.
-* After editing the settings click on the "OK - Save settings" button below.
+- Log in as admin (with the access data you specified at the installation; the login link is on the top right of the forum main page).
+- After logging in a link "Admin" should appear. Click on this link to access the admin area.
+- Click on "Forum settings". A form with the most important configuration settings appears.
+- After editing the settings click on the "OK - Save settings" button below.
 
 ## Advanced settings
 
-Below the settings form there's a link "Advanced settings". Following this link you get a form where you can change the values of all setting variables:
+Below the settings form there's a link "Advanced settings". Following this link you get a form where you can change the values of **all** setting variables:
 
 <dl>
 
@@ -198,7 +198,12 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>tag_cloud_scale_min</dt>
 <dd>minimum word weight for the tag cloud</dd>
 <dt>temp_block_ip_after_repeated_failed_logins</dt>
-<dd>temporarily block an ip after repeated failed logins, old behaviour (since 2.0 to 2.3.6.1): 0 = disabled / 1 = enabled, new behaviour (since 2.3.7 - ) 0 = disabled / >0 = blocking time in minutes (enabled)</dd>
+<dd>temporarily block an ip after repeated failed logins
+ <ul>
+  <li>old behaviour (since 2.0 to 2.3.6.1): 0 = disabled / 1 = enabled</li>
+  <li>new behaviour (since 2.3.7 - ) 0 = disabled / >0 = blocking time in minutes (enabled)</li>
+ </ul>
+</dd>
 <dt>template</dt>
 <dd>name of the template directory (until version 2.1).</dd>
 <dt>terms_of_use_agreement</dt>
