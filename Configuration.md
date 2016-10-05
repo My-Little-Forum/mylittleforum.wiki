@@ -194,11 +194,13 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>tag_cloud_day_period</dt>
 <dd>number of days relevant for the tag cloud</dd>
 <dt>tag_cloud_scale_max</dt>
-<dd>maximum word weight fpr the tag cloud</dd>
+<dd>maximum word weight for the tag cloud</dd>
 <dt>tag_cloud_scale_min</dt>
-<dd>minimum word weight fpr the tag cloud</dd>
+<dd>minimum word weight for the tag cloud</dd>
 <dt>temp_block_ip_after_repeated_failed_logins</dt>
-<dd>temporarily block an ip after repeated failed logins (0 = disabled / >0 = blocking time in minutes, since version 2.3.7)</dd>
+<dd>temporarily block an ip after repeated failed logins   
+**old behaviour** (*since 2.0 to 2.3.6.1*): 0 = disabled / 1 = enabled   
+**new behaviour** (*since 2.3.7 - *) 0 = disabled / >0 = blocking time in minutes (enabled)</dd>
 <dt>template</dt>
 <dd>name of the template directory (until version 2.1).</dd>
 <dt>terms_of_use_agreement</dt>
