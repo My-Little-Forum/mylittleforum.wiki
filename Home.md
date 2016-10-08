@@ -46,5 +46,6 @@ Thanks to the authors and development communities of the following resources use
 * Syntax highlighter: [GeSHi Generic Syntax Highlighter](http://qbnz.com/highlighter/)
 * Bad-Behavior spam protection: [Bad-Behavior](http://www.bad-behavior.ioerror.us/)
 * Akismet spam protection PHP class: [PHP Akismet Class](http://miphp.net/blog/view/new_akismet_class)
+* Stop forum spam protection: [stopforumspam.com](http://stopforumspam.com)
 * Icons: [Silk Icons](http://www.famfamfam.com/lab/icons/silk/)
 
