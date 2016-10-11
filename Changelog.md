@@ -1,3 +1,22 @@
+## 2.3.7 (2016-10-10)
+
+- feature: time limit for blocking IP after three failed login attempts is now configurable (`temp_block_ip_after_repeated_failed_logins` > 0)
+- fix: security issue, CSRF-protection
+- fix: security issue, relative path overwrite protection
+- fix: security issue, context-sesitive-masking of strings in HTML
+- fix: error in the update function, update over several versions was not possible
+- fix: language config, multiple use of a keyword with different text in different blocks
+- fix: spelling error (English language)
+- fix: misplaced background images for list items in the usermenu
+- fix: a further spelling error (German language)
+- fix: max-width for images in the ajax-preview
+- fix: a warning about variable name, that was used as function parameter and afterwards redeclared as new variable
+- fix: unintended closing the ajax-preview by clicking the horizontal scrollbar of the preview 
+- fix: added translation for two untranslated strings in the German language file
+- fix: use class constructor in the BBCodeClass, old behaviour is deprecated in actual PHP-versions
+- update: Smarty (3.1.30)
+- update: Bad Behaviour (2.2.19)
+
 ## 2.3.6.1 (2016-08-04)
 
 - fix: forgot to actualise some scripts and files (install.php, update.php and the changelog) when releasing 2.3.6
