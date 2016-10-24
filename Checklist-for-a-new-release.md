@@ -1,5 +1,3 @@
-# Checklist for a new release
-
 ## Preamble
 
 This list is an aide memoire to *the project team members*.
