@@ -9,11 +9,13 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 
-## HowTo's
+## Development
+
+### HowTo's
 
 - [Layout customisation](Layout customization)
 - [Localisation](Localization)
 
-## Development
+### Checklists
 
 - [Checklist for a new release](Checklist-for-a-new-release) 
