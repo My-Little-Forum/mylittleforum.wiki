@@ -11,6 +11,8 @@
 
 ## Development
 
+- [Developers and supporters](Developers-and-supporters)
+
 ### HowTo's
 
 - [Layout customisation](Layout customization)
