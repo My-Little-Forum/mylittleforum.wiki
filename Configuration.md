@@ -158,7 +158,7 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>quote_symbol</dt>
 <dd>character used as quote symbol</dd>
 <dt>register_mode</dt>
-<dd>whether users can register themselves (0), themselves with admin/mod activation or registration only ba admins</dd>
+<dd>whether users can register themselves (0), themselves with admin/mod activation (1) or registration only by admins (2)</dd>
 <dt>remember_last_visit</dt>
 <dd>set cookie with time of last visit to mark new postings (1=enabled/0=disabled)</dd>
 <dt>remember_userdata</dt>
