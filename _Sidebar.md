@@ -8,6 +8,7 @@
 
 - [Installation](Installation)
 - [Configuration](Configuration)
+- [Update](Update)
 
 ## Development
 
