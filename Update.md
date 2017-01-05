@@ -1,8 +1,10 @@
-## An important note for updates to versions higher than 2.3.5
+## Notes beforehand the update
+
+### An important note for updates from a version up to 2.3.4 to versions higher than 2.3.5
 
 With the version 2.3.5 the PHP lib mysqli was introduced. That and further changes made the version safe for the use with PHP7. But it has also a side effect for updates from versions below 2.3.5 to versions newer than 2.3.5. An update from –let's say– 2.3.3 to 2.3.7 will fail because of the different libs for accessing MySQL. One needs a mandatory interim update to the [version 2.3.5](https://github.com/ilosuna/mylittleforum/releases/tag/v2.3.5). That leads us to …
 
-## A second important note for ommiting versions
+### A second important note for ommiting versions
 
 Because of a bug the list of updateable files does not contain all files, when one ommits versions in an update i.e. from 2.3.2 to 2.3.5. The update script points only to the files of the target version. In the example these are the files for version 2.3.5, but not the files of the ommited version 2.3.4. This will cause an broken installation. One solution is, to bypass this with the upload of all files of the new version after step 1 of the update. A second solution is the step by step update of every version until one reaches the target version.
 
