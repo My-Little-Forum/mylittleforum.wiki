@@ -11,6 +11,7 @@ This list is an aide memoire to *the project team members*.
     - code to execute the database queries (if necessary)
 - Add the list of new features, fixed bugs and actualised plugins to the file `CHANGELOG`.
 - Add the version number and the release date to the file `index.php`, line 8 (` * @version …`).
+- Add the pure version number to the file `config/VERSION` (since version 2.3.99.1, **no linebreak**).
 - Create a git tag with the version number (format v2.x[.x]) after commiting the above mentioned changes and submit it to Github.
 - Create a new release entry on Github from the just now created tag.
     - use version number from the tag
