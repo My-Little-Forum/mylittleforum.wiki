@@ -1,3 +1,26 @@
+## 2.4 (2017-02-16)
+
+- fixed wrong category in select field when editing an entry
+- fixed URL for latest release leads now to the page of the release instead to "latest"
+- fixed NULL value for bookmarks table field order_id
+- fixed wrong use of PHP construct break in an if-block
+- fixed accidentally duplicating of settings when installing the forum with a database backup
+- fixed the unexpected behaviour of the refresh link and in context the new and read marking of entries
+- fixed the view breaking diyplay of images that are wider than the viewport of the browser and the width of the Ajax-preview
+- fixed the issue of unnecessarily displaying the Ajax-preview when the entry itself is empty
+- fixed a buggy handling of blocked IPs when one tries to log in
+- added a form field to the user settings to remove a specified gender
+- added a few HTML-elements for housing of interpunctions in the entries meta data
+- added the possibility to trigger the Ajax-preview by mouse over on the icon
+- added a function for bookmarking entries
+- added an email message to a user that was activated by an administrator
+- added a warning for the forum team about the not from the server removed installation script
+- added a notification for the forum team about registered but not activated users
+- added a notification for the forum team about the current version number of the installation
+- added a notification for the forum team about the actual available release with a link to the download location
+- added a link to the releases list for the case, that the query for the actual available release failes
+- do not add and remove inline styles of HTML-elements with JavaScript, toggle class names instead
+
 ## 2.3.7 (2016-10-10)
 
 - feature: time limit for blocking IP after three failed login attempts is now configurable (`temp_block_ip_after_repeated_failed_logins` > 0)
