@@ -4,15 +4,15 @@ This list is an aide memoire to *the project team members*.
 
 ## Steps to take
 
-- Add CREATE-table-statements to the files `install.sql` and `update.sql` (if necessary).
+- Add database-statements (`CREATE`, `INSERT` and so on) to the files `install.sql` and `update.sql` (if necessary).
 - Check the code for the installation and update for completeness.
     - list of changed files
     - new entry in the arrays of version numbers that have to be actualised
     - code to execute the database queries (if necessary)
 - Add the list of new features, fixed bugs and actualised plugins to the file `CHANGELOG`.
-- Add the version number and the release date to the file `index.php`, line 8 (` * @version …`).
+- Add the version number and the release date to the file `index.php`, line 10 (` * @version …`).
 - Add the pure version number to the file `config/VERSION` (since version 2.3.99.1, **no linebreak**).
-- Create a git tag with the version number (format 2.x[.x]) after commiting the above mentioned changes and submit it to Github.
+- Create a git tag with the version number (format 2.x[.x]) after commiting the above mentioned changes and submitting it to Github.
 - Create a new release entry on Github from the just now created tag.
     - use version number from the tag
     - add a header, use the format of the present release entries
