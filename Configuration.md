@@ -140,7 +140,7 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>mail_parameter</dt>
 <dd>sets additional_parameters for the php mail() function</dd>
 <dt>max_read_items</dt>
-<dd>Maximum number of read postings saved in user settings and cookie (since version 2.2).</dd>
+<dd>Maximum number of read postings saved in user settings and cookie (since version 2.2) (see also `read_state_expiration_date`).</dd>
 <dt>min_pw_length</dt>
 <dd>minimum number of characters in passwords</dd>
 <dt>name_maxlength</dt>
@@ -157,6 +157,8 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dd>maximum number of characters in profiels</dd>
 <dt>quote_symbol</dt>
 <dd>character used as quote symbol</dd>
+<dt>read_state_expiration_date</dt>
+<dd>Number of days the info about an entry was read by a certain user should be stored (since version 2.4) (see also `max_read_items`).</dd>
 <dt>register_mode</dt>
 <dd>whether users can register themselves (0), themselves with admin/mod activation (1) or registration only by admins (2)</dd>
 <dt>remember_last_visit</dt>
