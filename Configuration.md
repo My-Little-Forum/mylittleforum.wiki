@@ -139,8 +139,8 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dd>maximum length of a word in the location name</dd>
 <dt>mail_parameter</dt>
 <dd>sets additional_parameters for the php mail() function</dd>
-<dt>max_read_items</dt>
-<dd>Maximum number of read postings saved in user settings and cookie (since version 2.2) (see also <i><b>read_state_expiration_date</b></i>).</dd>
+<dt><s>max_read_items</s></dt>
+<dd>Maximum number of read postings saved in user settings and cookie (since version 2.2, obsolete with version 2.4.3, from 2.4.3 on see <i><b>read_state_expiration_method</b></i> and <i><b>read_state_expiration_value</b></i>).</dd>
 <dt>min_pw_length</dt>
 <dd>minimum number of characters in passwords</dd>
 <dt>name_maxlength</dt>
@@ -157,8 +157,12 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dd>maximum number of characters in profiels</dd>
 <dt>quote_symbol</dt>
 <dd>character used as quote symbol</dd>
-<dt>read_state_expiration_date</dt>
-<dd>Number of days the info about an entry was read by a certain user should be stored (since version 2.4) (see also <i><b>max_read_items</b></i>).</dd>
+<dt><s>read_state_expiration_date</s></dt>
+<dd>Number of days the info about an entry was read by a certain user should be stored (since version 2.4, obsolete with version 2.4.3, from 2.4.3 on see <i><b>read_state_expiration_method</b></i> and <i><b>read_state_expiration_value</b></i>).</dd>
+<dt>read_state_expiration_method</dt>
+<dd>Method to use for limiting the number of stored info about which entries was read by whom (since version 2.4.3, see also <i><b>read_state_expiration_value</b></i>.</dd>
+<dt>read_state_expiration_value</dt>
+<dd>Number of days or number of entries for which the info about it was read by a certain user should be stored (since version 2.4.3, see also <i><b>read_state_expiration_method</b></i>.</dd>
 <dt>register_mode</dt>
 <dd>whether users can register themselves (0), themselves with admin/mod activation (1) or registration only by admins (2)</dd>
 <dt>remember_last_visit</dt>
