@@ -16,7 +16,7 @@
 
 ### HowTo's
 
-- [Layout customisation](Layout customization)
+- [Layout customisation](Layout customisation)
 - [Localisation](Localization)
 
 ### Checklists
