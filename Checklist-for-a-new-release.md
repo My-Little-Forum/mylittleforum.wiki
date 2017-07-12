@@ -16,5 +16,6 @@ This list is an aide memoire to *the project team members*.
 - Create a new release entry on Github from the just now created tag.
     - use version number from the tag
     - add a header, use the format of the present release entries
-    - list the features, bug fixes and updates, use therefore the `CHANGELOG` as source
+    - list the features, bug fixes and updates, use therefore the file `CHANGELOG` as source
+- Transfer the list of bug fixes, features and updates (in that order) to the wiki page [Changelog](Changelog).
 - Create an entry for the new release in the project forum.
