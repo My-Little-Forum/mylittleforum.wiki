@@ -1,3 +1,28 @@
+## 2.4.3 (2017-07-10)
+
+- fixed a lost CSS-rule for element `#image-canvas`
+- fixed gratuitous graphical separator for link list, removed it
+- fixed cache handling, newer IE-versions was not taken into account
+- fixed marking as unread for visited entries which was dropped from the list of visited entries
+- fixed collation of the user name field to distinguish between "a" and "ä" (example)
+- fixed a doubled key in the language files
+- prepopulate the field for the forum-URL in the installation script with the protocol which is actually in use
+- add further indices to several database tables to speed up the loading time of the forum
+- enhanced handling of read status (new setting for selection of handling scheme), in general higher values for number of entries to keep or time period until removing them from the list (see also [project wiki, configuration](https://github.com/ilosuna/mylittleforum/wiki/Configuration), settings `read_state_expiration_method` and `read_state_expiration_value`)
+
+## 2.4.2 (2017-03-12)
+
+- fixed the installation of the settings table without a PK on the column 'name' (in update procedure since 2.3.99.1, only relevant for forums, which was fresh installed with a version from 2.3.99.1 up to 2.4.1)
+- fixed the lack of the gender-radio-button in the user editing form of the admin area
+- fixed the undesirably setting of class .read for not registered and not logged in visitors of a forum
+- added alphabetical ordering of the list of files and directories which has to be updated (only relevant for the update process)
+
+## 2.4.1 (2017-02-20)
+
+- fixed a lost `a` in the defaults template `style.css`, only relevant, when using `style.css` instead `style.min.css`
+- fixed compatibility with PHP 5.2, even when an update to (at least) PHP 5.6 is recommended
+- fixed a non descriptive error message for the absence of the new file `config/VERSION` (must be present when installing or updating)
+
 ## 2.4 (2017-02-16)
 
 - fixed wrong category in select field when editing an entry
