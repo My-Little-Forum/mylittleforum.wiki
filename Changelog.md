@@ -34,11 +34,11 @@
 
 - fixed wrong category in select field when editing an entry
 - fixed URL for latest release leads now to the page of the release instead to "latest"
-- fixed NULL value for bookmarks table field order_id
+- fixed NULL value for bookmarks table field `order_id`
 - fixed wrong use of PHP construct break in an if-block
 - fixed accidentally duplicating of settings when installing the forum with a database backup
 - fixed the unexpected behaviour of the refresh link and in context the new and read marking of entries
-- fixed the view breaking diyplay of images that are wider than the viewport of the browser and the width of the Ajax-preview
+- fixed the view breaking display of images that are wider than the viewport of the browser and the width of the Ajax-preview
 - fixed the issue of unnecessarily displaying the Ajax-preview when the entry itself is empty
 - fixed a buggy handling of blocked IPs when one tries to log in
 - added a form field to the user settings to remove a specified gender
@@ -58,7 +58,7 @@
 - feature: time limit for blocking IP after three failed login attempts is now configurable (`temp_block_ip_after_repeated_failed_logins` > 0)
 - fix: security issue, CSRF-protection
 - fix: security issue, relative path overwrite protection
-- fix: security issue, context-sesitive-masking of strings in HTML
+- fix: security issue, context-sensitive-masking of strings in HTML
 - fix: error in the update function, update over several versions was not possible
 - fix: language config, multiple use of a keyword with different text in different blocks
 - fix: spelling error (English language)
@@ -82,7 +82,7 @@
 - fix: wrong database connection data leads to a white page in case of a bug where an error message should be shown: [aa246404de](https://github.com/ilosuna/mylittleforum/commit/aa246404de76340e5c2f8d316619bba3bb88c7c6)
 - fix: wrong and imprecise translations in german.lang: i.e. [1f8cd40a46](https://github.com/ilosuna/mylittleforum/commit/1f8cd40a4621aa1d28aa66a4aa6ce9aec7d1ff7e) and [8f3b2ffcc4](https://github.com/ilosuna/mylittleforum/commit/8f3b2ffcc4038b1536291bed10d15bf3e859039b)
 - fix: wrong field format for `mlf2_userdata.last_login`: [dc60c18780](https://github.com/ilosuna/mylittleforum/commit/dc60c187802d42452facee8cb60b92ca4ffcb4d4)
-- fix: masking of an forgotten ampersand: [c6622a6636](https://github.com/ilosuna/mylittleforum/commit/c6622a66362236e88b63da839600af4ec34d13ef)
+- fix: masking of a forgotten ampersand: [c6622a6636](https://github.com/ilosuna/mylittleforum/commit/c6622a66362236e88b63da839600af4ec34d13ef)
 
 ## 2.3.5 (2016-06-02)
 
