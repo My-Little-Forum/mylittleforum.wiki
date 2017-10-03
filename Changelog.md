@@ -1,3 +1,10 @@
+## 2.4.4 (2017-10-03)
+
+- fixed the by mistake overwritten user type
+- fixed not accepted email addresses with a TLD longer than four chars
+- fixed not marking the opening message of a thread as new if a new answer was posted and the thread is folded
+- make the error message of the update script for wrong or non existing file config/VERSION more descriptive
+
 ## 2.4.3 (2017-07-10)
 
 - fixed a lost CSS-rule for element `#image-canvas`
