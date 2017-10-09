@@ -1,3 +1,9 @@
+## 2.4.5 (2017-10-09)
+
+- fixed wrong variable name in the function getMessageStatus
+- removed an orphaned code fragment, that never was in use
+- add a meta element named "referrer", that causes not sending a referrer when open an external link or (for older browsers) sending a referrer with only the domain part as a small contribution for forum users privacy
+
 ## 2.4.4 (2017-10-03)
 
 - fixed the by mistake overwritten user type
