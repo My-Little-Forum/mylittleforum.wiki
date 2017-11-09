@@ -9,6 +9,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Update](Update)
+- [Special changelog for theme developers and editors](Changelog-for-themes)
 
 ## Development
 
