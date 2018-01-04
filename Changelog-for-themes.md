@@ -1,3 +1,12 @@
+## Version 2.4.7
+
+### Add new css class for honey pots, pull request #305
+
+For spam protection, new text fields are added to the forms that should be invisible.
+
+- `form p.hp { display: none; }` new introduced rule block
+
+
 ## Version 2.4.6
 
 ### Changed structure in the latest postings list, pull requests #266, #269
