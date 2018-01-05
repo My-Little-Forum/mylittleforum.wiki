@@ -1,11 +1,14 @@
 ## Version 2.4.7
 
-### Add new css class for honey pots, pull request #305
+### Add new HTML elements and CSS class for honey pots, pull request #305
 
 For spam protection, new text fields are added to the forms that should be invisible.
 
+- new [hidden field for CSRF-token](https://github.com/ilosuna/mylittleforum/blob/4354f5b6510321867b20e07e44e0ba115fc8ee4b/themes/default/subtemplates/posting.inc.tpl#L51) in `posting.inc.tpl`
+- [new](https://github.com/ilosuna/mylittleforum/blob/2.4.7/themes/default/subtemplates/posting.inc.tpl#L87) [fields](https://github.com/ilosuna/mylittleforum/blob/4354f5b6510321867b20e07e44e0ba115fc8ee4b/themes/default/subtemplates/posting.inc.tpl#L97) for honeypots in `posting.inc.tpl`, made invisible with the new CSS rule for `form p.hp`
+- [new](https://github.com/ilosuna/mylittleforum/blob/4354f5b6510321867b20e07e44e0ba115fc8ee4b/themes/default/subtemplates/register.inc.tpl#L22) [fields](https://github.com/ilosuna/mylittleforum/blob/4354f5b6510321867b20e07e44e0ba115fc8ee4b/themes/default/subtemplates/register.inc.tpl#L28) for honeypots in `register.inc.tpl`, made invisible with the new CSS rule for `form p.hp`
+- tabindices for all form fields [in `register.inc.tpl`](https://github.com/ilosuna/mylittleforum/blob/2.4.7/themes/default/subtemplates/register.inc.tpl#L28)
 - `form p.hp { display: none; }` new introduced rule block
-
 
 ## Version 2.4.6
 
