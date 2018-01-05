@@ -1,4 +1,4 @@
-To install my little forum you need a web server or web hosting account (Linux/Apache recommended) with PHP 5 and MySQL >= 4.1. Follow these steps to install the forum:
+To install my little forum you need a web server or web hosting account (Linux/Apache recommended) with minimal PHP 5.4 (since version 2.4.7) and MySQL >= 4.1. Follow these steps to install the forum:
 
 1. Unzip the script package
 1. Upload the complete folder `forum` to your server
