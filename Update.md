@@ -1,5 +1,7 @@
 ## Notes beforehand the update
 
+Please read the release message to take notice of eventual changes of the minimal system requirements.
+
 ### An important note for updates from a version up to 2.3.4 to versions higher than 2.3.5
 
 With the version 2.3.5 the PHP lib mysqli was introduced. That and further changes made the version safe for the use with PHP7. But it has also a side effect for updates from versions below 2.3.5 to versions newer than 2.3.5. An update from –let's say– 2.3.3 to 2.3.7 will fail because of the different libs for accessing MySQL. One needs a mandatory interim update to the [version 2.3.5](https://github.com/ilosuna/mylittleforum/releases/tag/v2.3.5). That leads us to …
