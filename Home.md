@@ -4,7 +4,7 @@ my little forum is a simple PHP and MySQL based internet forum that displays the
 
 ## Demo and project discussion forum
 
-* http://mylittleforum.net/forum/
+* https://mylittleforum.net/forum/
 
 ## Features
 
