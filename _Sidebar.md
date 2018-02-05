@@ -4,7 +4,7 @@
 - [FAQ](FAQ)
 - [Changelog](Changelog)
 
-## For the admins
+## For the forum operators
 
 - [Installation](Installation)
 - [Configuration](Configuration)
