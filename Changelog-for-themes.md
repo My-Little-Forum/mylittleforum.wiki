@@ -1,3 +1,7 @@
+## Version 2.4.8
+
+- added hidden input fields for CSRF-tokens to the templates [`user_edit.inc.tpl`](https://github.com/ilosuna/mylittleforum/blob/fa9375033aca0978959befdf9b52208d0120f8fd/themes/default/subtemplates/user_edit.inc.tpl#L14), [`user_edit_email.inc.tpl`](https://github.com/ilosuna/mylittleforum/blob/fa9375033aca0978959befdf9b52208d0120f8fd/themes/default/subtemplates/user_edit_email.inc.tpl#L15) and [`user_edit_pw.inc.tpl`](https://github.com/ilosuna/mylittleforum/blob/fa9375033aca0978959befdf9b52208d0120f8fd/themes/default/subtemplates/user_edit_pw.inc.tpl#L13).
+
 ## Version 2.4.7
 
 ### Add new HTML elements and CSS class for honey pots, pull request #305
