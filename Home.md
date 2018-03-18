@@ -31,8 +31,8 @@ These features are advantageous for more serious or technical discussions where 
 ## Developers and supporters
 
 * [Mark](http://mark.hoschek.com/) (alias Alex): project initiator, php coding
+* [Auge](http://www.auge8472.de/): php coding and [template design](https://projekt-mlf.de), forum moderator
 * [Micha](http://derletztekick.com/): JavaScript and php coding, forum moderator
-* [Auge](http://www.auge8472.de/): patcher, forum moderator
 * [Alfie](http://bebac.at/): patcher, forum moderator
 * [Robert](http://www.bttr-software.de/): patcher, forum moderator
 
