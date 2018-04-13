@@ -1,6 +1,6 @@
 ## Version 2.4.9
 
-### Mouse cursor pointer is added to hovered elements
+Mouse cursor pointer is added to hovered elements
 
 `label { cursor:pointer; }`
 
