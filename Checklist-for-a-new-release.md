@@ -18,4 +18,4 @@ This list is an aide memoire to *the project team members*.
     - add a header, use the format of the present release entries
     - list the features, bug fixes and updates, use therefore the file `CHANGELOG` as source
 - Transfer the list of bug fixes, features and updates (in that order) to the wiki page [Changelog](Changelog).
-- Create an entry for the new release in the project forum.
+- Create an entry for the new release in [the project forum](https://mylittleforum.net/forum/).
