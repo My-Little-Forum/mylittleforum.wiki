@@ -1,3 +1,18 @@
+## Version 2.4.10
+
+- added a new template for the output of an external document (currently the data privacy statement or the terms of use) [named `subtemplates/user_agreement.inc.tpl`](https://github.com/ilosuna/mylittleforum/blob/master/themes/default/subtemplates/user_agreement.inc.tpl)
+- added a rule for setting the height of the iframe in the new template in the files [`style.css` (line 167)](https://github.com/ilosuna/mylittleforum/blob/master/themes/default/style.css#L167) and [`style.min.css` (line 119)](https://github.com/ilosuna/mylittleforum/blob/master/themes/default/style.min.css#L119)
+- changed the order of elements in [the HTML-header in `main.tpl`](https://github.com/auge8472/mylittleforum/blob/84412bf121429915558f3b4980f08a64b5135580/themes/default/main.tpl#L4) the meta element for the charset and the title element interchanged their order
+- added the section for the data privacy statement in the settings view [in `subtemplates/admin.inc.tpl` (lines 80 to 83)](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/admin.inc.tpl#L80)
+- several changes because of the data privacy statement code in the posting form in `subtemplates/posting.inc.tpl`
+    - added [a hidden input in the lines 73-75](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/posting.inc.tpl#L73)
+    - added the variable `$data_privacy_agreement` to [the if-condition in line 235](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/posting.inc.tpl#L235)
+    - added the necessary [form elements for agreeing to the data privacy statement](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/posting.inc.tpl#L261) in lines 261-266
+   - reset the values of the attribute tabindex for the form elements that follows the new block in the lines [278](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/posting.inc.tpl#L278) and [284](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/posting.inc.tpl#L284)
+- several changes because of the data privacy statement code in the registration form in `subtemplates/register.inc.tpl`
+    - added the necessary [form elements for agreeing to the data privacy statement](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/register.inc.tpl#L41) in lines 41-44
+   - reset the values of the attribute tabindex for the form elements that follows the new block in the lines [50](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/register.inc.tpl#L50), [53](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/register.inc.tpl#L53) and [56](https://github.com/auge8472/mylittleforum/blob/0cf2ac96abf3d3ae554a098a648bb007972db450/themes/default/subtemplates/register.inc.tpl#L56)
+
 ## Version 2.4.9
 
 Mouse cursor pointer is added to hovered elements
