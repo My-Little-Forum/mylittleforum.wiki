@@ -1,3 +1,8 @@
+## Version 2.4.11
+
+- The new template `user_agreement.inc.tpl` contained [an error in the allocation of the variable for the URL of the terms of use agreement](https://github.com/ilosuna/mylittleforum/pull/381/files). Instead the corect URL the one for a data privacy statement got included. If tehre was no URL for a privacy statement, the user saw a blank page in the iframe when the user had to agree to a terms of use agreement.
+- There was a orphan underscore in [line 85 of the file `admin.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/380/files#diff-59c64e258fd11781b8bba0dc9b7a9550R85). It's very unlikely, that one copied this char to an own theme but for the sake of completeness …
+
 ## Version 2.4.10
 
 - added a new template for the output of an external document (currently the data privacy statement or the terms of use) [named `subtemplates/user_agreement.inc.tpl`](https://github.com/ilosuna/mylittleforum/blob/master/themes/default/subtemplates/user_agreement.inc.tpl)
