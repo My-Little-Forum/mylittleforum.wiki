@@ -17,5 +17,6 @@ This list is an aide memoire to *the project team members*.
     - use version number from the tag
     - add a header, use the format of the present release entries
     - list the features, bug fixes and updates, use therefore the file `CHANGELOG` as source
-- Transfer the list of bug fixes, features and updates (in that order) to the wiki page [Changelog](Changelog).
+- Transfer the list of bug fixes, features and updates (in that order) to the wiki page [Changelog](https://github.com/ilosuna/mylittleforum/wiki/Changelog).
+- Add notices about the theme related changes to the wiki page [Changelog for themes](https://github.com/ilosuna/mylittleforum/wiki/Changelog-for-themes)
 - Create an entry for the new release in [the project forum](https://mylittleforum.net/forum/).
