@@ -1,8 +1,8 @@
 ## Version 2.4.13
 
 - The names of several form fields in the registration and the posting form are built dynamically from now on. Because of that the name attributes of these fields are variables in the templates. Additionally a few fields of the registration form changed their order to prevent an issue with the Firefox browser (the password fields follows now immediately after the user name field). See therefore …
-    - the related [changes in `posting.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/387/files#diff-a2db8c7539ab2bcae8e4f9ffe4a92e28)
-    - the related [changes in `register.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/387/files#diff-72ea91e0ed86b6c84082539a7a9dee3b)
+    - … the related [changes in `posting.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/387/files#diff-a2db8c7539ab2bcae8e4f9ffe4a92e28)
+    - … the related [changes in `register.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/387/files#diff-72ea91e0ed86b6c84082539a7a9dee3b)
 
 ## Version 2.4.11
 
