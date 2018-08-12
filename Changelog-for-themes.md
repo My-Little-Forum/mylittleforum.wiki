@@ -1,3 +1,9 @@
+## Version 2.4.13
+
+- The names of several form fields in the registration and the posting form are built dynamically from now on. Because of that the name attributes of these fields are variables in the templates. Additionally a few fields of the registration form changed their order to prevent an issue with the Firefox browser (the password fields follows now immediately after the user name field). See therefore …
+    - the related [changes in `posting.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/387/files#diff-a2db8c7539ab2bcae8e4f9ffe4a92e28)
+    - the related [changes in `register.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/387/files#diff-72ea91e0ed86b6c84082539a7a9dee3b)
+
 ## Version 2.4.11
 
 - The new template `user_agreement.inc.tpl` contained [an error in the allocation of the variable for the URL of the terms of use agreement](https://github.com/ilosuna/mylittleforum/pull/381/files). Instead the corect URL the one for a data privacy statement got included. If tehre was no URL for a privacy statement, the user saw a blank page in the iframe when the user had to agree to a terms of use agreement.
