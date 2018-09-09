@@ -160,7 +160,14 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt><s>read_state_expiration_date</s></dt>
 <dd>Number of days the info about an entry was read by a certain user should be stored (since version 2.4, obsolete with version 2.4.3, from 2.4.3 on see <i><b>read_state_expiration_method</b></i> and <i><b>read_state_expiration_value</b></i>).</dd>
 <dt>read_state_expiration_method</dt>
-<dd>Method to use for limiting the number of stored info about which entries was read by whom (since version 2.4.3, see also <i><b>read_state_expiration_value</b></i>.</dd>
+<dd>Method to use for limiting the number of stored info about which entries was read by whom (since version 2.4.3, see also <i><b>read_state_expiration_value</b></i>. Possible values:
+<ul>
+<li>0: the read status of an entry, read by a specific user, will remain for the life time of the forum</li>
+<li>1: number of entries per user (was setting max_read_items before, default value was increased from 200 to 500!)</li>
+<li>2: number of days until an entry outdates</li>
+<li>3: remove entries in the moment, when a thread gets automatically locked</li>
+</ul>
+</dd>
 <dt>read_state_expiration_value</dt>
 <dd>Number of days or number of entries for which the info about it was read by a certain user should be stored (since version 2.4.3, see also <i><b>read_state_expiration_method</b></i>.</dd>
 <dt>register_mode</dt>
