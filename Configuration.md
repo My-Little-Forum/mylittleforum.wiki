@@ -94,7 +94,7 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>email_maxlength</dt>
 <dd>Maximum length of email addresses</dd>
 <dt>email_notification_unregistered</dt>
-<dd>Whether unregistered users can receive e-mail notifications (1) or not (2).</dd>
+<dd>Whether unregistered users can receive e-mail notifications (1) or not (0).</dd>
 <dt>empty_postings_possible</dt>
 <dd>Whether postings without text are possible (1) or not (2).</dd>
 <dt>entries_by_users_only</dt>
