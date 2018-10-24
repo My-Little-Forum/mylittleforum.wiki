@@ -32,7 +32,7 @@ These features are advantageous for more serious or technical discussions where 
 
 * [Mark](http://mark.hoschek.com/) (alias Alex): project initiator, php coding (Github: [ilosuna](https://github.com/ilosuna))
 * [Auge](http://www.auge8472.de/): php coding and [template design](https://projekt-mlf.de), forum moderator (Github: [auge8472](https://github.com/auge8472))
-* [Micha](http://derletztekick.com/): JavaScript and php coding, forum moderator (Github: [loesler](https://github.com/loesler))
+* [Micha](https://software.applied-geodesy.org/): JavaScript and php coding, forum moderator (Github: [loesler](https://github.com/loesler))
 * [Alfie](http://bebac.at/): patcher, forum moderator (Github: [Helmut01](https://github.com/Helmut01))
 * [Robert](http://www.bttr-software.de/): patcher, forum moderator (Github: [bttrx](https://github.com/bttrx))
 
