@@ -1,3 +1,9 @@
+## Version 2.4.14
+
+- Several forms in [the admin template got hidden fields](https://github.com/ilosuna/mylittleforum/commit/98140cac40f5e200516fcf0838f0b049367aeed9#diff-59c64e258fd11781b8bba0dc9b7a9550) for CSRF-tokens. This is to prevent attacks from other browser tabs.
+- Because of the new possibility to [make the password input visible in the registration form](https://github.com/ilosuna/mylittleforum/commit/f17271221bc92a505ee6e4c9d8f64da1f7aeed5d#diff-72ea91e0ed86b6c84082539a7a9dee3b), the second passowrd field was removed and the following form fields got new, lower tab indexes.
+- To show a message about an processed unsubscription from a forum entry we introduced [a new subtemplate named  `posting_unsubscribe.inc.tpl`](https://github.com/ilosuna/mylittleforum/commit/29cd188b8b56e6b5dc6d416006354a107a8f883e#diff-686c5e672675d0bab92839d51a239f7e).
+
 ## Version 2.4.13
 
 - The names of several form fields in the registration and the posting form are built dynamically from now on. Because of that the name attributes of these fields are variables in the templates. Additionally a few fields of the registration form changed their order to prevent an issue with the Firefox browser (the password fields follows now immediately after the user name field). See therefore …
