@@ -1,3 +1,7 @@
+## Version 2.4.15
+
+No new changes in the default theme.
+
 ## Version 2.4.14
 
 - Several forms in [the admin template got hidden fields](https://github.com/ilosuna/mylittleforum/commit/98140cac40f5e200516fcf0838f0b049367aeed9#diff-59c64e258fd11781b8bba0dc9b7a9550) for CSRF-tokens. This is to prevent attacks from other browser tabs. The form fields are *mandatory*. The values from forms will not be processed without the CSRF-token fields.
