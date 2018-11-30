@@ -1,3 +1,8 @@
+## 2.4.15 (2018-11-30)
+
+- fixed: it was impossible to edit an entry
+- fixed: subscribung to or unsubscribing from an entry was not possible when saving the edit of an entry (after solving the issue above)
+
 ## 2.4.14 (2018-11-26)
 
 - fixed: several forms in the admin area lacked the CSRF-token
