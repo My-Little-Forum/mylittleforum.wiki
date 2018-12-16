@@ -73,6 +73,10 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dd>Views counter (1=enabled/0=disabled)</dd>
 <dt>daily_actions_time</dt>
 <dd>Time to perform the "daily actions" (clearing up data etc.); e.g. "3:30" means that the first request after 3:30 AM (server time) will trigger it (since version 2.1).</dd>
+<dt>data_privacy_agreement</dt>
+<dd>whether unregistered users have to agree to the data privacy statement in order to post messages or register</dd>
+<dt>data_privacy_statement_url</dt>
+<dd>URL of the data privacy statement</dd>
 <dt>deep_reply</dt>
 <dd>From which level (number) a reply is handeled as "deep reply" (affects the indentation).</dd>
 <dt>default_email_contact</dt>
@@ -222,7 +226,7 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>terms_of_use_agreement</dt>
 <dd>whether unregistered users have to agree to terms of use in order to post messages or register</dd>
 <dt>terms_of_use_url</dt>
-<dd>URL to the terms of use</dd>
+<dd>URL of the terms of use</dd>
 <dt>text_maxlength</dt>
 <dd>maximum number of characters in messages</dd>
 <dt>text_word_maxlength</dt>
