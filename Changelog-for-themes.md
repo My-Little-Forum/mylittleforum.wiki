@@ -1,4 +1,12 @@
-## Version 2.4.15
+## Version 2.4.17
+
+- The [`user_edit.inc.tpl` got a new table row](https://github.com/ilosuna/mylittleforum/pull/434/files#diff-1dd655b955de2b3dab384e015d8b916f) with a link to a close-account-function. The function itself causes [a new template named `user_remove_account.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/434/files#diff-7ea91132ac5c35153064a30d2941001a).
+- We forgot to remove a password confirmation field from the change-password-function in [the template `user_edit_pw.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/435/files#diff-000ed51be673101c90633f5d3c090121).
+- We removed a pair of classes from several form fields in the admin panel. Changes apply to [the template `admin.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/437/commits/f266b153f78c43bce8c7719049046e57cb91cd0b#diff-59c64e258fd11781b8bba0dc9b7a9550).
+- The addition of two links for resetting the acceptance to the terms of use and/or the data privacy statement applies also to [the `admin.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/430/files#diff-59c64e258fd11781b8bba0dc9b7a9550).
+- To list the possible new requirements for the password strength, changes to the templates [`register.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/438/files#diff-72ea91e0ed86b6c84082539a7a9dee3b) and [`user_edit_pw.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/438/files#diff-000ed51be673101c90633f5d3c090121) are necessary. 
+
+## Version 2.4.15 and 2.4.16
 
 No new changes in the default theme.
 
