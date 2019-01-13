@@ -1,3 +1,7 @@
+## Version 2.4.18
+
+- The CSS of the default theme got one update to prevent the thumbnail images in a posting to take the full height of the posting. The relevant [changes are accessible](https://github.com/ilosuna/mylittleforum/pull/442/files) in pull request #442.
+
 ## Version 2.4.17
 
 - The [`user_edit.inc.tpl` got a new table row](https://github.com/ilosuna/mylittleforum/pull/434/files#diff-1dd655b955de2b3dab384e015d8b916f) with a link to a close-account-function. The function itself causes [a new template named `user_remove_account.inc.tpl`](https://github.com/ilosuna/mylittleforum/pull/434/files#diff-7ea91132ac5c35153064a30d2941001a).
