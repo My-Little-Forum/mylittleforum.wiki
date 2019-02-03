@@ -16,7 +16,7 @@ my little forum is a simple PHP and MySQL based internet forum that displays the
 * Avatars
 * RSS Feeds
 * Template engine (Smarty)
-* Different methods of spam protection (can be combined: graphical/mathematical CAPTCHA, wordfilter, IP filter, Akismet, Bad-Behavior)
+* Different methods of spam protection (can be combined: graphical/mathematical CAPTCHA, wordfilter, IP filter, Akismet, Bad-Behavior, Stop Forum Spam)
 * Localization: language files, time zone and UTF-8 support (see current version for already available languages)
 
 ## What is it (not)?
@@ -24,7 +24,7 @@ my little forum is a simple PHP and MySQL based internet forum that displays the
 my little forum is no common bulletin board! Basic differences to common bulletin boards are:
 
 * The messages are displayed in a threaded tree structure (even though there are different ways to display the messages - bulletin board like as well).
-* On the main page all current threads are displayed directly (no clicking through sub-forums necessary; selecting single categories possible).
+* On the main page all current threads are displayed directly (no clicking through sub-forums necessary; selecting single categories is possible).
 
 These features are advantageous for more serious or technical discussions where the relationship between the messages is important (who replied to whom). In many cases, however, bulletin boards with linear display of the messages are more popular.
 
