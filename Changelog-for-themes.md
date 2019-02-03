@@ -1,3 +1,8 @@
+## Version 2.4.19
+
+- To ensure the correct height of an image in the Ajax-preview the height is set to `auto` [in the CSS files](https://github.com/ilosuna/mylittleforum/pull/447/files).
+- The settings section in the admin.inc.tpl got a new variable name. Previous variable `$settings` is now named `$edSet`. See the details in [the file tab of pull request 449](https://github.com/ilosuna/mylittleforum/pull/449/commits/20e3cd57746ea7bc7af2cd1761b2ce2fed704cb3#diff-59c64e258fd11781b8bba0dc9b7a9550).
+
 ## Version 2.4.18
 
 - The CSS of the default theme got one update to prevent the thumbnail images in a posting to take the full height of the posting. The relevant [changes are accessible](https://github.com/ilosuna/mylittleforum/pull/442/files) in pull request #442.
