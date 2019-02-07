@@ -1,3 +1,8 @@
+## 2.4.19.1 (2019-02-07)
+
+- fixed: because of a check for an invalid array structure the forum responded every when and then with white pages (browser dependent), HTTP-status 500 or a PHP-warning about an undefined array index
+- fixed: We used the function mysqli_fetch_all in two cases and even the underlying PHP-library "mysqlnd" is the default MySQL-driver for PHP since PHP 5.3, the function does not exist in every PHP installation of a newer version (evidence for a PHP 5.6-installation without the function in the project forum, this entry and the follow up), we now use mysqli_fetch_assoc in a while-loop instead
+
 ## 2.4.19 (2019-02-03)
 
 - fixed: when editing a posting, an activated subscription can not be saved in the database because of a syntax error on the database query
