@@ -1,3 +1,9 @@
+## 2.4.20 (2019-05-15)
+
+- fixed: call for a removed function in the JS-code
+- fixed: inconsistend mail encoding, depended on an input string and could therefore result in wrong encoding, now fixed to the encoding, provided in the language file (normally UTF-8)
+- fixed: missing CSRF-token in case of deleting postings
+
 ## 2.4.19.1 (2019-02-07)
 
 - fixed: because of a check for an invalid array structure the forum responded every when and then with white pages (browser dependent), HTTP-status 500 or a PHP-warning about an undefined array index
