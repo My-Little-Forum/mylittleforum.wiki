@@ -1,3 +1,7 @@
+## Version 2.4.20
+
+- Because of the added checks for the CSRF-token for the calls to delete one or more postings, a few templates (entry.inc.tpl, index.inc.tpl, index_table.inc.tpl, thread.inc.tpl, thread_linear.inc.tpl) was changed to add the token to the calls. Please search for `{$CSRF_TOKEN}` in the [view of changed places](https://github.com/ilosuna/mylittleforum/commit/a5e675172224f0a6fa7e86d1215ee0230f305ad6) to locate the exact places you have to change in your own theme. You will not be able to delete a posting without adapt these changes! 
+
 ## Version 2.4.19
 
 - To ensure the correct height of an image in the Ajax-preview the height is set to `auto` [in the CSS files](https://github.com/ilosuna/mylittleforum/pull/447/files).
