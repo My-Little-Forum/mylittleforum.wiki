@@ -32,7 +32,7 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>auto_lock_old_threads</dt>
 <dd>Number of days after a thread will be locked automatically (0=disabled).</dd>
 <dt>autolink</dt>
-<dd>Whether URLs sould be replaced by links (1) or not (0).</dd>
+<dd>Whether URLs should be replaced by links (1) or not (0).</dd>
 <dt>autologin</dt>
 <dd>Should automatic log in by cookie be available? (1=enabled/0=disabled)</dd>
 <dt>avatar_max_filesize</dt>
