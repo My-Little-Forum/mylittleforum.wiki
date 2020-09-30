@@ -36,6 +36,8 @@ These features are advantageous for more serious or technical discussions where 
 * [Alfie](http://bebac.at/): patcher, forum moderator (Github: [Helmut01](https://github.com/Helmut01))
 * [Robert](http://www.bttr-software.de/): patcher, forum moderator (Github: [bttrx](https://github.com/bttrx))
 
+For a complete list of contributors see [Github's project contributors page](https://github.com/ilosuna/mylittleforum/graphs/contributors).
+
 ## Other resources used in my little forum
 
 Thanks to the authors and development communities of the following resources used in my little forum:
