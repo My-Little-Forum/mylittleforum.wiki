@@ -18,6 +18,7 @@ my little forum is a simple PHP and MySQL based internet forum that displays the
 * Template engine (Smarty)
 * Different methods of spam protection (can be combined: graphical/mathematical CAPTCHA, wordfilter, IP filter, Akismet, Bad-Behavior, Stop Forum Spam)
 * Localization: language files, time zone and UTF-8 support (see current version for already available languages)
+* since version 20220508.1 (2.5.0) support for storing data in utf8mb4 in the database (brings emoji-support 🎉)
 
 ## What is it (not)?
 
@@ -50,4 +51,4 @@ Thanks to the authors and development communities of the following resources use
 * Akismet spam protection PHP class: [PHP Akismet Class](http://miphp.net/blog/view/new_akismet_class)
 * Stop forum spam protection: [stopforumspam.com](http://stopforumspam.com)
 * Icons: [Silk Icons](http://www.famfamfam.com/lab/icons/silk/)
-
+* Bayes based spam detection: [B8](https://nasauber.de/opensource/b8/)
