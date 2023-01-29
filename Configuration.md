@@ -104,9 +104,9 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dt>entries_by_users_only</dt>
 <dd>Whether only registered users can post messages (1) or unregistered users, too (0).</dd>
 <dt>flash_default_height</dt>
-<dd>default height of flash videos (only if bbcode_flash is enabled; since version 2.1)</dd>
+<dd>default height of flash videos (only if bbcode_flash is enabled; since version 2.1, removed with 20220508.1)</dd>
 <dt>flash_default_width</dt>
-<dd>default width of flash videos (only if bbcode_flash is enabled; since version 2.1)</dd>
+<dd>default width of flash videos (only if bbcode_flash is enabled; since version 2.1, removed with 20220508.1)</dd>
 <dt>flood_prevention_minutes</dt>
 <dd>how many minutes an IP address is blocked from posting again (0=disabled)</dd>
 <dt>fold_threads</dt>
