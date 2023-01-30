@@ -51,8 +51,8 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dd>BB Code for code (1=enabled/0=disabled).</dd>
 <dt>bbcode_color</dt>
 <dd>BB Code for text color (1=enabled/0=disabled)</dd>
-<dt>bbcode_flash</dt>
-<dd>BB Code to insert flash videos (1=enabled/0=disabled; since version 2.1)</dd>
+<dt><s>bbcode_flash</s></dt>
+<dd>BB Code to insert flash videos (1=enabled/0=disabled; since version 2.1, removed with 20220508.1)</dd>
 <dt>bbcode_img</dt>
 <dd>BB Code for images (1=enabled/0=disabled)</dd>
 <dt>bbcode_size</dt>
@@ -103,9 +103,9 @@ Below the settings form there's a link "Advanced settings". Following this link 
 <dd>Whether postings without text are possible (1) or not (0).</dd>
 <dt>entries_by_users_only</dt>
 <dd>Whether only registered users can post messages (1) or unregistered users, too (0).</dd>
-<dt>flash_default_height</dt>
+<dt><s>flash_default_height</s></dt>
 <dd>default height of flash videos (only if bbcode_flash is enabled; since version 2.1, removed with 20220508.1)</dd>
-<dt>flash_default_width</dt>
+<dt><s>flash_default_width</s></dt>
 <dd>default width of flash videos (only if bbcode_flash is enabled; since version 2.1, removed with 20220508.1)</dd>
 <dt>flood_prevention_minutes</dt>
 <dd>how many minutes an IP address is blocked from posting again (0=disabled)</dd>
