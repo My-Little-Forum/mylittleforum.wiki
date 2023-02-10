@@ -1,14 +1,20 @@
 ## Basic considerations
 
-If one wants to have a customised layout for the forum, one need to change the HTML-templates or the CSS-rules. The script My Little Forum contains a small theme-engine and brings a default theme with it. One can make the changes in the default theme, but in this case the changes can get lost during the next update. So this way **is not recommended**.
+**My Little Forum 2** uses [Smarty](http://www.smarty.net/) as template engine. The template files are stored in the directory `templates/default`. The main structure can be changed by editing the files `main.tpl` (HTML with Smarty tags) and the CSS rulesets in `style.css` and `style.min.css`. The default style file is `style.min.css`, so editing this file might be enough to change the theme. It is recommended to transfer the changes also to `style.css` in the style of this file because of the better readability when studying the code at a later date.
+
+If one wants to have a customised layout for the forum, one need to change the HTML-templates or the CSS-rules. The script My Little Forum brings a default theme with it. One can make the changes in the default theme, but in this case the changes can get lost during the next update when one forgets to adapt the own changes to the template files of the new version. So this way **is not recommended**.
 
 ### The recommended way
 
-It's *strongly recommended* to copy the default theme to a neighbouring directory (in example to `themes\mytheme`) and to implement the necessary changes into this new theme. If the default theme will get changes, you only need to identify these changes and transfer the changes to your own theme. Until your transfer it may occur that a new function or setting is inaccessible or one or a few elements are displaced. But your own theme will not be completely broken. If it's only a changed default theme, it would.
+It's *strongly recommended* to copy the default theme to a neighbouring directory (in example to `themes\mytheme`) and to implement the necessary changes into this new theme. If the default theme will get changes, you only need to identify these changes and transfer the changes to your own theme. Until your transfer it may occur that a new function or setting is inaccessible or one or a few elements are displaced. But your own theme will not be completely broken. If it's only a changed the default theme, it would.
+
+## Links
+
+- [Smarty For Template Designers](http://www.smarty.net/manual/en/smarty.for.designers.php)
 
 ## Parts of a theme
 
-Status as of version 2.4.
+Status as of version 20220803.1 (2.5.4).
 
 ### The root directory
 
