@@ -14,7 +14,7 @@ It's *strongly recommended* to copy the default theme to a neighbouring director
 
 ## Parts of a theme
 
-Status as of version 20220803.1 (2.5.4).
+The structure documentation was initially based on version 2.4.0. Current status as of version 20220803.1 (2.5.4).
 
 ### The root directory
 
@@ -78,7 +78,7 @@ Most of the file names should be self-explanatory. The files `bg_gradient_*.png`
     - fold_thread.png
     - folder.png
     - homepage.png
-    - keep_eye_on.png (new with version 20220529.1)
+    - *keep_eye_on.png* (new with version 20220529.1)
     - lock_user.png
     - locked.png
     - male.png
@@ -128,18 +128,18 @@ Most of the file names should be self-explanatory. The files `bg_gradient_*.png`
     - posting_manage_postings.inc.tpl
     - posting_move.inc.tpl
     - posting_report_spam.inc.tpl
-    - posting_unsubscribe.inc.tpl (new with version 2.4.14)
+    - *posting_unsubscribe.inc.tpl* (new with version 2.4.14)
     - register.inc.tpl
     - search.inc.tpl
     - subnavigation_1.inc.tpl
     - subnavigation_2.inc.tpl
     - thread.inc.tpl
     - thread_linear.inc.tpl
-    - user_agreement.inc.tpl (new with version 2.4.10)
+    - *user_agreement.inc.tpl* (new with version 2.4.10)
     - user.inc.tpl
     - user_edit.inc.tpl
     - user_edit_email.inc.tpl
     - user_edit_pw.inc.tpl
     - user_postings.inc.tpl
     - user_profile.inc.tpl
-    - user_remove_account.inc.tpl (new with version 2.4.17)
+    - *user_remove_account.inc.tpl* (new with version 2.4.17)
