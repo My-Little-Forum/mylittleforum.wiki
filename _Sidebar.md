@@ -3,6 +3,7 @@
 - [Home](./)
 - [FAQ](FAQ)
 - [Changelog](Changelog)
+- [BB‐Codes](BB‐Codes)
 
 ## For the forum operators
 
