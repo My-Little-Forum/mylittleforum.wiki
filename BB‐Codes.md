@@ -13,6 +13,9 @@ For some of the BB-Codes the forum software provides a UI to insert them in the 
 - `[u][/u]` for <u>underlined text</u>
 - `[link][/link]` or `[url][/url]` for links,  
    use it as `[link]URL[/link]` or `[link=URL]linktext[/link]` (or with `[url]` instead of `[link]`)
+- `[ins][/ins]` for marking subsequently inserted text, introduced with [PR #699](https://github.com/My-Little-Forum/mylittleforum/pull/699)
+- `[del][/del]` for marking subsequently deleted text, introduced with [PR #699](https://github.com/My-Little-Forum/mylittleforum/pull/699)
+- `[s][/s]` for marking text with a strike through line (similar to `[del]`), introduced with [PR #699](https://github.com/My-Little-Forum/mylittleforum/pull/699)
 
 ### BB-Codes, enabled with `bbcode_code = 1`
 
