@@ -38,13 +38,13 @@ Please be aware, that user agent strings are, as IPs, moving targets. Especially
 
 ## E-Mail address check with Stop Forum Spam
 
-This filter method is available since version 2.0 of My Little Forum. It is an *external service*.
+This filter method is available since version 2.3.2 of My Little Forum. It is an *external service*.
 
 If activated, the forum sends a request to [Stop Forum Spam](https://www.stopforumspam.com/) (SFS) with the e-mail address when and only when a visitor creates an account. to check for known addresses of spam senders. If the request to SFS returns, that the address is known as spam sender, the registration will be cancelled.
 
 ## Posting and e-mail content check with Akismet
 
-This filter method is available since version 2.0 of My Little Forum. It is an *external service*.
+This filter method is available (at least) since version 2.2.0 of My Little Forum. It is an *external service*.
 
 This filter can be applied either to postings or to contact form messages, that should be sent by e-mail, or to both. If enabled, the content in question is sent to the [Akismet](https://akismet.com/) service to check for suspected spam. Such a posting is instantly deleted or hidden and can be manually marked as spam in the view for suspected spam cases by a member of the forum team and displayed in the normal view or confirmed as spam and deleted.
 
