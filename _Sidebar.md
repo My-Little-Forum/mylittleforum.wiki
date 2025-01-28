@@ -4,6 +4,7 @@
 - [FAQ](FAQ)
 - [Changelog](Changelog)
 - [BB‐Codes](BB‐Codes)
+- [Spam prevention methods](Spam-prevention)
 
 ## For the forum operators
 
