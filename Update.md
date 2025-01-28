@@ -8,13 +8,13 @@ With the version 2.3.5 the PHP lib mysqli was introduced. That and further chang
 
 ### A second important note for ommiting versions
 
-Because of a bug the list of updateable files does not contain all files, when one ommits versions in an update i.e. from 2.3.2 to 2.3.5. The update script points only to the files of the target version. In the example these are the files for version 2.3.5, but not the files of the ommited version 2.3.4. This will cause an broken installation. One solution is, to bypass this with the upload of all files of the new version after step 1 of the update. A second solution is the step by step update of every version until one reaches the target version.
+Because of a bug the list of updateable files does not contain all files, when one ommits versions in an update i.e. from 2.3.2 to 2.3.5. The update script points only to the files of the target version. In the example these are the files for version 2.3.5, but not the files of the ommited version 2.3.4. This will cause a broken installation. One solution is, to bypass this with the upload of all files of the new version after step 1 of the update. A second solution is the step by step update of every version until one reaches the target version.
 
 This bug was solved in the version 2.3.7. Please take the important note for updates to versions higher than 2.3.5 note into account! You can find it above↑ the current note.
 
 ## Preparation
 
-Check your forum for the currently installed version. Got to admin area=>update and look for the "actual version" (actual installed version). Compare your version with the [actual available release](https://github.com/ilosuna/mylittleforum/releases/latest). If a newer version is available, download and unzip it on your computer.
+Check your forum for the currently installed version. Go to admin area=>update and look for the "actual version" (the currently installed version). Compare your version with the [currently available release](https://github.com/ilosuna/mylittleforum/releases/latest). If a newer version is available, download and unzip it on your computer.
 
 ## The update process in itself
 
