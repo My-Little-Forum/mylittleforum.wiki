@@ -14,16 +14,21 @@ This bug was solved in the version 2.3.7. Please take the important note for upd
 
 ## Preparation
 
-Check your forum for the currently installed version. Go to admin area=>update and look for the "actual version" (the currently installed version). Compare your version with the [currently available release](https://github.com/ilosuna/mylittleforum/releases/latest). If a newer version is available, download and unzip it on your computer.
+You have to be an administrator of the forum you want to update.
+
+Check your forum for the currently installed version. Go to admin area=>update and look for the "actual version" (the currently installed version). Compare your version with the [currently available release](https://github.com/ilosuna/mylittleforum/releases/latest). If a newer version is available, download and unzip it on your computer. Operators of versions starting with version 2.4(.0) can check the currently available release in the admin panel.
 
 ## The update process in itself
 
 1. Please notice the changes of filenames and behaviour!
     - up to version 2.3.7: Load the files `update/update_2.x_2.3.php` and `update/update.sql` up to the server.
-    - above version 2.3.7: Load the files `update/update_2.3.5_2.4.php`, `config/VERSION` and `update/update.sql` up to the server.
+    - above version 2.3.7 up to 2.4.24: Load the files `update/update_2.3.5_2.4.php`, `config/VERSION` and `update/update.sql` up to the server.
+    - above version 2.4.99.1 up to 20220803.1 (2.5.4): Load the files `update/update_2.4.19.1_2.5.php` and `config/VERSION` up to the server.
+    - above version 20220803.1 (2.5.4): Load the files `update/update_2.4.19_2.5.php` and `config/VERSION` up to the server.
 1. Open the page admin area=>settings and disable the forum.
 1. Open the page admin area=>update. Now you should see the link to the update-file. Attention: it might be possible, that the list contains the old *and* the new update file (see point 1 of this list).
-1. Follow the link. The script applies in a first step the database changes.
+1. Follow the link and provide your password.
+1. After successfully sending and checking of the password, the script applies in a first step the database changes.
 1. When no errors occurs, you'll see now a list of all directories and files, that have to be updated or replaced.
     1. Update the directories and files.
     1. *Special case __plugins__*: If the developers of a plugin changes the file structure of their software, it could be the case, that files got renamed or removed from the project. To prevent your plugin directories to get crowded with obsolete files over several updates, you should –when updating– delete the old directory of the plugin on the server and upload the new plugin directory from the new version to the server.
@@ -32,4 +37,4 @@ Check your forum for the currently installed version. Go to admin area=>update a
 
 ## Post-processing
 
-Delete the files `update/update_2.x_2.3.php` respectively `update/update_2.3.5_2.4.php` and `update/update.sql` from the server.
+Delete the directory `update` from the server.
