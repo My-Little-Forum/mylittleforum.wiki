@@ -10,7 +10,7 @@ The subject and metadata entries in the thread trees contain a set of icons at t
 
 The screenshot shows a thread tree in one of the overview pages. At the end of every entry line one can see a set of icons. Most of them are interactive. The icon with the eye in example is an informational icon only.
 
-An opening entry, the first entry in a thread shows an icon bar with up to five icons.
+An opening entry, which is the first entry in a thread, shows an icon bar with up to five icons.
 
 ![A thread tree trail of an opening posting with content](https://github.com/user-attachments/assets/167382dc-0b6d-439a-ab93-b154b4f6325a)
 
