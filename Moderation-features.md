@@ -52,4 +52,4 @@ Whether in the single post view or in one of the thread views, there is a set of
 - **spam** (accessible only for forum team members): link to the form to mark an entry as spam, possibly train the spam filter with its content and delete it.
 - **not spam** (accessible only for forum team members): link to the form to mark an entry as ham and possibly train the spam filter with its content.
 - **lock/unlock** (accessible only for forum team members): lock or unlock the posting. One can not reply to a locked posting. 
-- **lock thread/unlock thread** (accessible only for forum team members): lock or unlock the complete thread with all of its postings. One can not reply to any postingin a locked thread.
+- **lock thread/unlock thread** (accessible only for forum team members): lock or unlock the complete thread with all of its postings. One can not reply to any of the postings in a locked thread.
