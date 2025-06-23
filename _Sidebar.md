@@ -11,6 +11,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Update](Update)
+- [Moderation Features](Moderation-features)
 - [Special changelog for theme developers and editors](Changelog-for-themes)
 
 ## Development
