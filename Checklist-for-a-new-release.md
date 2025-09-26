@@ -12,7 +12,7 @@ This list is an aide memoire to *the project team members*.
 - Add the list of new features, fixed bugs and actualised plugins to the file `CHANGELOG`.
 - Add the version number and the release date to the file `index.php`, line 10 (` * @version …`).
 - Add the pure version number to the file `config/VERSION` (since version 2.3.99.1, **no linebreak**).
-- Create a git tag with the version number after committing the above mentioned changes and submitting it to Github.The format was "2.x[.x]" before version 2.5 and is from then on the date  with a trailing consecutively number after a dot (example: "20220501.0")
+- Create a git tag with the version number after committing the above mentioned changes and submitting it to Github.The format was "2.x[.x]" before version 2.5 and is from then on the date  with a trailing consecutively number after a dot (example: "20220501.0") that starts counting from "1" again every day
 - Create a new release entry on Github from the just now created tag.
     - use version number from the tag
     - add a header, use the format of the present release entries
