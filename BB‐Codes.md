@@ -20,7 +20,7 @@ For some of the BB-Codes the forum software provides a UI to insert them in the 
 ### BB-Codes, enabled with `bbcode_code = 1`
 
 - `[code][/code]` for codeblocks,  
-   it's possible to add a coding language to the opening tag, in example `[code=html]`,
+   it's possible to add a coding language to the opening tag, in example `[code=html]`,  
    this feature has to be activated separately with `syntax_highlighter` set to `1`
 - `[inlinecode][/inlinecode]` for code snippets like `$variable = value;` inside a text block
 
@@ -44,11 +44,13 @@ For some of the BB-Codes the forum software provides a UI to insert them in the 
 
 ### BB-Codes, enabled with `bbcode_tex = 1`
 
-- `[tex]formula[/tex]` for mathematic and scientific formulas,
-    it is necessary to provide a URL to a MathJax library in the setting `bbcode_latex_uri`,
+- `[tex]formula[/tex]` for mathematic and scientific formulas,  
+    it is necessary to provide a URL to a MathJax library in the setting `bbcode_latex_uri`,  
     the linked MathJax instance can be hosted locally under the domain of the forum as well be taken from a [CDN](https://en.wikipedia.org/wiki/Content_delivery_network)
 
 ### BB-Codes, enabled with `bbcode_media = 1`
 
-- `[media type=audio`]URL[/media]` for conversion of a given URL of an audio file to the HTML element `<audio>`, supported audio file formats: MP3, OGG, WAV
-- `[media type=video`]URL[/media]` for conversion of a given URL of an video file to the HTML element `<video>`, supported video file format: MP4
+- `[media type=audio]URL[/media]` for conversion of a given URL of an audio file to the HTML element `<audio>`,  
+    supported audio file formats: MP3, OGG, WAV
+- `[media type=video]URL[/media]` for conversion of a given URL of an video file to the HTML element `<video>`,  
+    supported video file format: MP4
