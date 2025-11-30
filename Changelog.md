@@ -1,3 +1,78 @@
+## 20241215.1 (2.5.7) (2024-12-15)
+
+- changed: use modern form elements and field types, where it is appropriate
+- changed: set autofocus into the first input element of a form after loading the page, where it is appropriate
+- changed: add attribute required for form fields, that must be completed, this might prevent unnecessarily sending form contents
+- changed: rearrange the text input field and the formatting buttons in the posting form
+- changed: make the posting form behaviour better on mobile devices and for screen-reader programs
+- changed: rework of the popups for uploading images for use in postings and also the form for uploading avatar images
+- changed: reformatting of the thread tree items with breaking points to behave better in narrow viewports
+- changed: move the no-text icon from the end of the subject to the icon list after the metadata (author and date)
+- changed: set the posting date into a time element, enhances the machine readability
+- fixed: broken SQL query for selecting the postings of a specified category on a thread overview page
+- fixed: make images of type WebP appear in the uploaded images gallery in the upload images popup
+- fixed: restrict the sidebar in narrow viewports to its width
+- fixed: prevent the use of unhidden passwords for the AI training of browser vendors
+- fixed: added forgotten writing direction aware formatting for form elements
+- fixed: take the time of a posting and the time of registration of a user into account, when checking for a username collision
+- fixed: do not check for a username collision when an administrator or moderatior edits a posting of an unregistered forum user
+- fixed: remove tabindex attributes from form elements which caused a weird tab order on the posting form page
+
+## 20240827.1 (2.5.6) (2024-08-27)
+
+- changed: rewrite the styling (CSS) to support languages, written from right to left
+- changed: far better support of displaying the forum on mobile devices
+- changed: translate "Sidebar" to "Barre laterale" in italian language
+- fixed: display hours in 24-hours-format in german language
+- fixed: display date and time according to the syntax of the PHP DateTimeInterface in arabic language
+- fixed: include the column `mlf2_entries.last_reply` into the select, which is used in the `ORDER-BY`-clause
+- fixed: a few issues in the upgrade script
+
+## 20240729.1 (2.5.5) (2024-07-29)
+
+- feature: lazy loading of images in forum entries, that are not in the viewport when loading a page with entries
+- feature: add BB-codes `[ins]`, `[del]` and `[s]`, mainly intended to mark subsequent changes
+- changed: new upgrade script, from now on it is possible to use also version 2.4.19 as starting point of an upgrade
+- changed: apply database performance enhancements, this was provided by @joeiacoponi1 (thank you)
+- changed: enhancements and corrections in a few translations (simplified chinese, traditional chinese, danish, english, french, spanish)
+- changed: add new language arabic, this has been contributed by Abdul Salam in the project forum
+- changed: unify the use of the pagination link lists, from now on they are shown above and below the page content, where in use
+- changed: set the new source URL for the MathJax CDN, that is recommended by the project
+- changed: remove the spam prevention method Bad Behavior because the projects seems to be dead since a longer time
+- changed: all database tables use now the charset utf8mb4, the previously in some cases used utf8 (a.k.a. utf8mb3) will be deprecated by MySQL in one of the next server main versions
+- changed: use the SameSite attribute in cookies
+- fixed: resize the columns `mlf2_useronline.ip` and `mlf2_logincontrol.ip` to 128  bytes, `mlf2_useronline.ip` was 15 bytes long and caused HTTP-500-errors in case of visitors with IPv6
+- fixed: the mouse cursor should show up as pointer when hovering buttons
+- fixed: prevent passwords being sent for spell checking to Google when the content of a password field is shown as plain text
+- fixed: a few occurences of dates and times, that did not follow the new time formatting
+- fixed: add missing strings for the administration of the Bayes based spam prevention filter (B8)
+- fixed: correct a few errors in the HTML-structure of several templates
+- fixed: replace function `imagerotate` with `imageflip` in the captcha class because `imagerotate` failed to work in some cases
+- fixed: check for existince of a given category before using it in the template
+
+## 20220803.1 (2.5.4) (2022-08-03)
+
+- feature: support the upload of WebP-images
+- changed: semantic HTML-elements on several places and modern CSS-rules (flexboxes instead floating boxes here and there)
+- fixed: remove outdated query parts that tried to access column `mlf2_entries.email_notifications`
+- fixed: ensure, that sígnatures are reliably positioned under all content of a forum entry
+- fixed: putting the cursor into the empty search field in the page header and pressing [Enter] led to a PHP warning
+- fixed: (partially) when classifying entries in locked threads the threads get unlocked sometimes, happens more seldom now but there is a remaining corner case to inspect
+- fixed: wrong order of altering the column `mlf2_userdata.user_email`, defining the unique-key for this column before changing its charset to utf8 (without 'mb4') leads to the error of a to long index in some MySQL-versions
+- fixed: remove multiple definitions of unique indexes for the columns `mlf2_userdata.user_name` and `mlf2_userdata.user_email` in the installation and update scripts, the indexes does not break the structure but they are superfluous
+
+## 20220529.1 (2.5.3) (2022-05-29)
+
+- feature: show an icon to admins and mods for entries that are not classified as ham or spam if spam detection service B8 or Akismet is activated
+- changed: first overhaul of the main section of forum pages, affects mainly the main views (thread listings) and the administration start page
+- fixed: when deleting a user delete also the notification switch in the entries table, normally we use the subscriptions table for this but in forums with entries that was handled with the old subscription handling it might be possible, that there are old subscriptions for registered users left
+
+## 20220517.1 (2.5.2) (2022-05-17)
+
+- fixed: the feature "inactivity notification" sent an unlimited number of e-mails, what caused the project domain to get blacklisted; to prevent this for external forum operators, the number of e-mails is now limited to 5 per daily action
+- fixed: because of the fixed height of the page header the user menu was inaccessible on narrow viewports since the change from XHTML 1.0 to HTML (5)
+- the column `mlf2_userdata.user_email` was to large for using an index with charset utf8mb4 on MySQL 5.5 and 5.6, reset it to charset utf8 (3 byte chars only)
+
 ## 20220509.1 (2.5.1) (2022-05-09)
 
 - feature: stick the page footer to the bottom of the viewport with the help of a CSS-flexbox
