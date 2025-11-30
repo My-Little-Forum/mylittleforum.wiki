@@ -1,5 +1,4 @@
 ## 20251129.1 (2.5.13) (2025-11-29)
------------------------
 
 - featurette: link to instantaneously reload the version information for PHP, the database server and its product name, attention: there is a delay of 10 seconds after the latest reload
 - featurette: make the size of the icons following the font size, until then they only scaled when zooming the site
