@@ -1,3 +1,68 @@
+## 20251129.1 (2.5.13) (2025-11-29)
+-----------------------
+
+- featurette: link to instantaneously reload the version information for PHP, the database server and its product name, attention: there is a delay of 10 seconds after the latest reload
+- featurette: make the size of the icons following the font size, until then they only scaled when zooming the site
+- changed: the default font size of the main content of the forum pages is now 1rem
+- changed: removed many font size and line height definitions which are obsolete with the change to the default font size of 1rem
+- changed: put (more or less) all occurences of radio buttons and checkboxes into lists
+- changed: use more modern techniques for making the left column of settings tables lookong different than the other column(s) and table rows of other tables striped, this makes the use of classes .a, .b, .c and .d in each row or column obsolete
+- changed: optimise the code to generate and set the sorting icons in the heading cells of the user data listing tables
+- changed: use the narrow non breaking space for the (R) marker for registered users
+- changed: remove the ability to sort the users data listing table (not the one on the admin panel!) by e-mail-addresses because the addresses are invisible for the visitor
+- changed: remove CSS code for elements which does no more exist since a long time
+- changed: summarise the repeated definitions for similar elements where possible
+- fixed: use classic formatting of the ISO-timestamps with the PHP function date, with INTL-date-formatter the ISO date will falsely be localised
+- fixed: remove outdated JS-code to include images which are already gone
+- fixed: make the function links in user data, categories, smilies, pages and bookmark tables appearing in one line and not breaking into a second line
+
+## 20251021.1 (2.5.12) (2025-10-21)
+
+- fixed: sanitise numeric input with PHP function intval in preparation of saving it to the database to prevent a possible SQL-injection, reported by Github user @XY20130630 (CVE-2025-62606)
+
+## 20251010.1 (2.5.11) (2025-10-10)
+
+- feature: show the version numbers of PHP and the database server as well as the product name of the database server in the version info box in the admin panel
+- featurette: show the information about a new release if the version number is newer than the installed version; show the link to the latest release in the case that the script was not able to read the version data of the latest release from Github.
+- fixed: correct the BB-code `[media]` and `[flash]` rendering, it didn't work if the forum setting autolink was enabled
+- fixed: rendering of old entries with BB-code `[flash]`, regular expression didn't match links to Youtube
+- fixed: remove the turkish transalation in its current state; when enabling the turkish language the forum code breaks and it is not accessible anymore
+
+## 20250921.1 (2.5.10) (2025-09-21)
+
+- feature: BB-code for video and audio media (supports native HTML elements audio and video and YouTube content in iframes, old media which BB-code flash is supported again (read only))
+- feature: almost all pixel images of the default theme are now replaced with natively scalable SVG images
+- feature: for logged in administrators the forum is accessible and looks enabled even it is actually disabled, so they may overlook the actual status of the forum, because of this we added a message bar on all pages, visible for administrators and moderators, for the case that the forum is disabled
+- feature: replace the JS-based popover code for images which are displayed with their thumbnails in postings with native HTML popovers which are still generated with JavaScript, without working JavaScript the thumbnails still link to the image itself
+- feature: add the infrastructure to separate the lists for files to upload and files to delete in the upgrade process; this will work only with future versions, not for the current upgrade!
+- featurette: add a pagination bar at the top of the search results list if this is necessary
+- featurette: combine the links to block and lock a thread, was two permanently displayed links before
+- featurette: introduce a SVG favicon and larger favicons in PNG format
+- fixed: initialise the variable `$last_posting` in `includes/user.inc.php` as array and not with `NULL`
+- fixed: several styling issues (dedoupling HTML- and CSS-code, removing unused HTML- and CSS-code, simplifying HTML- and CSS-code)
+
+## 20250422.1 (2.5.9) (2025-04-22)
+
+- changed: rework a few forms for providing the admins password and for creating new categories in the admin area
+- changed: replace all PNG and GIF icons, which are in use in the admin area, with SVG icons
+- fixed: when introducing the new feature of adding entries for existing but unmanaged uploads we changed a column name but forgot to change it in the upload processing script, corrected the column name
+- fixed: when introducing the new feature of adding entries for existing but unmanaged uploads we changed the column definition for the uploaders ID to store only `NULL` or IDs of existing users, this did not take into account entries from users that have since been deleted, check for such entries and set the uploaders ID to NULL before changing the column definition
+- fixed: when adding the attribute UNSIGNED to several index columns we forgot to define AUTO_INCREMENT for `column mlf2_tags.id`, this caused hiding of completely new tags behind an invalid index
+- fixed: remove a superfluous comma in a postings metadata in the template `themes/default/subtemplates/entry.inc.tpl`
+
+## 20250323.1 (2.5.8) (2025-03-23)
+
+- feature: add database entries for uploaded images that was uploaded before the upload management was introduced, add new icons for it as SVG
+- changed: change the appearance of the sidebar toggle in its heading, add new icons for it as SVG
+- changed: replace a few occurences of JavaScript-based focus setting to form fields with the corresponding HTML attributes
+- changed: all index columns and columns, that stores indexes as foreign keys are unsigned now, this doubles their value range
+- changed: new appearance of the templates for login, registration and sending forgotten passwords
+- fixed: added INTL time format strings to all language files according the languages own rules when known
+- fixed: remove the emtying of a search field when setting the focus to the field
+- fixed: display MySQL errors in the upgrade script, was broken before
+- fixed: a user list, restricted to logged-in users, was still displayed after users logout
+- fixed: several errors in the HTML-structure in the posting form template
+
 ## 20241215.1 (2.5.7) (2024-12-15)
 
 - changed: use modern form elements and field types, where it is appropriate
