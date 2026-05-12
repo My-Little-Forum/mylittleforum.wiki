@@ -14,5 +14,5 @@
 
 ## Feature X doesn't work in browser Y!
 
-* We test the forum with current versions of common browsers but we don't waste our time getting it to work in outdated and buggy ones. If you have a fix for a special browser just let us know.
+* We test the forum with maximum three years old versions of common browsers. We use [CanIUse?](https://caniuse.com/) to support the browser tests. We don't waste our time getting it to work in completely outdated (versions, older than three years) or buggy browsers. If you have a fix for a specific browser just let us know.
 
