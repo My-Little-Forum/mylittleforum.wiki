@@ -47,8 +47,8 @@ Thanks to the authors and development communities of the following resources use
 * Smarty plugin to display the threads (recursion): [compiler.defun-plugin](http://lammfellpuschen.de/compiler.defun/)
 * BBCode Parser Class: [BBCode Parser Class](http://www.christian-seiler.de/projekte/php/bbcode/index_en.html)
 * Syntax highlighter: [GeSHi Generic Syntax Highlighter](http://qbnz.com/highlighter/)
-* Bad-Behavior spam protection: [Bad-Behavior](http://www.bad-behavior.ioerror.us/)
+* ~~Bad-Behavior spam protection~~ was removed with MLF version 20240729.1 because the project seems to be abandoned
 * Akismet spam protection PHP class: [PHP Akismet Class](http://miphp.net/blog/view/new_akismet_class)
 * Stop forum spam protection: [stopforumspam.com](http://stopforumspam.com)
-* Icons: [Silk Icons](http://www.famfamfam.com/lab/icons/silk/)
+* Icons: ~~Silk Icons~~ was replaced by [own SVG icons](https://github.com/My-Little-Forum/Classic-Icons) which at least tries to aim the look of Silk Icons
 * Bayes based spam detection: [B8](https://nasauber.de/opensource/b8/)
